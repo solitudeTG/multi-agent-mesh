@@ -1,0 +1,14 @@
+.agent/
+.superpowers/
+.worktrees/
+.public-hygiene/forbidden-patterns.local.txt
+node_modules/
+__pycache__/
+dist/
+out/
+coverage/
+playwright-report/
+test-results/
+*.log
+.data/
+apps/*/.data/
